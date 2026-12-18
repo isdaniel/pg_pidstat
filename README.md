@@ -149,3 +149,8 @@ Release builds use maximum optimization (`opt-level = 3`, fat LTO, single codege
 ## License
 
 See the project license file for details.
+
+## Resources
+
+- [Blog post](https://isdaniel.github.io/pg-pidstat-real-time-postgresql-backend-monitoring/)
+- [Blog homepage](https://isdaniel.github.io/)
